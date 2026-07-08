@@ -395,63 +395,59 @@ To establish trust among skeptical farmers, the backend implements symptom mappi
 ## 🖼️ Visual Showcase
 
 ### 1. Splash Screen
-![Splash Screen](docs/screenshots/Screenshot%202026-07-08%20214442.png)
-*Initial branding entrance animation with fluid fade-in logo transitions.*
+![Splash Screen](docs/screenshots/Splash%20Screen.png)
+*Initial branding entrance animation with fluid logo transitions.*
 
 ### 2. Onboarding Screen
-![Onboarding Screen](docs/screenshots/Screenshot%202026-07-08%20214510.png)
+![Onboarding Screen](docs/screenshots/Onboarding%20Screen.png)
 *A welcoming slider screen highlighting core features like disease scanning and weather advisory.*
 
 ### 3. Cryptographic Login Screen
-![Login Screen](docs/screenshots/Screenshot%202026-07-08%20214633.png)
+![Login Screen](docs/screenshots/Cryptographic%20Login%20Screen.png)
 *Multi-mode authentication portal supporting OTP SMS logs and secure login.*
 
 ### 4. Complete Profile Setup Wizard
-![Complete Profile Setup](docs/screenshots/Screenshot%202026-07-08%20214813.png)
+![Complete Profile Setup](docs/screenshots/Complete%20Profile%20Setup%20Wizard.png)
 *5-Step profile wizard configuring regional language preferences, geographic locations, and soil properties.*
 
 ### 5. Farmer Home Dashboard
-![Farmer Home Dashboard](docs/screenshots/Screenshot%202026-07-08%20215008.png)
+![Farmer Home Dashboard](docs/screenshots/Farmer%20Home%20Dashboard.png)
 *Central user dashboard showing weather advisor widgets, active crop listings, and quick action routes.*
 
 ### 6. Digital Farm Twin Coordinator
-![Digital Farm Twin](docs/screenshots/Screenshot%202026-07-08%20215121.png)
+![Digital Farm Twin](docs/screenshots/Digital%20Farm%20Twin%20Coordinator.png)
 *Renders active land parcel boundary polygons and localized soil telemetry on interactive maps.*
 
 ### 7. Weather Advisory Suite
-![Weather Advisory Suite](docs/screenshots/Screenshot%202026-07-08%20215201.png)
+![Weather Advisory Suite](docs/screenshots/Weather%20Advisory%20Suite.png)
 *Microclimatic weather insights showing rain timelines and preventative agricultural warnings.*
 
 ### 8. Earth Engine Satellite Mapping
-![Earth Engine Mapping](docs/screenshots/Screenshot%202026-07-08%20215310.png)
+![Earth Engine Mapping](docs/screenshots/Earth%20Engine%20Satellite%20Mapping.png)
 *Visualizes evolutions of soil vegetation indexes (NDVI, NDWI) retrieved via Earth Engine overlays.*
 
 ### 9. Crop Recommendation Dashboard
-![Crop Recommendation Dashboard](docs/screenshots/Screenshot%202026-07-08%20215354.png)
+![Crop Recommendation Dashboard](docs/screenshots/Crop%20Recommendation%20Dashboard.png)
 *Displays matched crop priorities and profit margin estimates derived from AI inference.*
 
 ### 10. Crop Health Suite & Leaf Scanner
-![Crop Health Suite](docs/screenshots/Screenshot%202026-07-08%20215433.png)
+![Crop Health Suite](docs/screenshots/Crop%20Health%20Suite%20%26%20Leaf%20Scanner.png)
 *Computer-vision leaf diagnostic scanning identifying crop blight diseases and chemical remedies.*
 
 ### 11. Decision Suite & Voice AI
-![Decision Suite](docs/screenshots/Screenshot%202026-07-08%20215703.png)
+![Decision Suite](docs/screenshots/Decision%20Suite%20%26%20Voice%20AI.png)
 *Interactive voice assistant chat allowing farmers to query agronomists in Hindi/Hinglish.*
 
 ### 12. Market Intelligence & Mandi Rates
-![Market Intelligence](docs/screenshots/Screenshot%202026-07-08%20215746.png)
+![Market Intelligence](docs/screenshots/Market%20Intelligence%20%26%20Mandi%20Rates.png)
 *Real-time mandi crop pricing monitors, MSP tables, and eligibility matches for government schemes.*
 
-### 13. Offline Synchronization Hub
-![Offline Sync Hub](docs/screenshots/Screenshot%202026-07-08%20215806.png)
-*Local storage buffers displaying reactive syncing states for zero-connectivity zones.*
-
-### 14. Village Analytics & Officer Dashboard
-![Officer Dashboard](docs/screenshots/Screenshot%202026-07-08%20215837.png)
+### 13. Village Analytics & Officer Dashboard
+![Officer Dashboard](docs/screenshots/Village%20Analytics%20%26%20Officer%20Dashboard.png)
 *Regional disease case metrics, field officer tracking, and local village threat dashboards.*
 
-### 15. System Metrics & Admin Console
-![Admin Console](docs/screenshots/Screenshot%202026-07-08%20215907.png)
+### 14. System Metrics & Admin Console
+![Admin Console](docs/screenshots/System%20Metrics%20%26%20Admin%20Console.png)
 *Operations analytics displaying user registrations, system API latencies, and service logs.*
 
 ---
