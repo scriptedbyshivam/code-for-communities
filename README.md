@@ -1,4 +1,4 @@
-# KrishiSaarthi AI 🌾
+# FarmSaarthi AI 🌾
 > **One AI. Every Farm. Every Decision.**
 
 [![Flutter](https://img.shields.io/badge/Flutter-3.22+-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev)
@@ -11,7 +11,7 @@
 [![Offline Ready](https://img.shields.io/badge/Offline-Synchronized-success?style=for-the-badge&logo=offline&logoColor=white)](#offline-support)
 [![Responsive](https://img.shields.io/badge/Responsive-Web_&_Mobile-8E24AA?style=for-the-badge)](#ui-showcase)
 [![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
-[![Hackathon](https://img.shields.io/badge/Hackathon-Agriculture_AI-red?style=for-the-badge)](#hackathon-mapping)
+[![Hackathon](https://img.shields.io/badge/Hackathon-Code_For_Communities-red?style=for-the-badge)](#hackathon-mapping)
 
 ---
 
@@ -51,7 +51,7 @@
 
 ## 🌟 Project Banner
 
-![KrishiSaarthi AI Banner](docs/banner.png)
+![FarmSaarthi AI Banner](docs/banner.png)
 
 > **AI Image Generation Prompt (Midjourney / DALL-E 3):**
 > *A high-tech digital agriculture wide banner showing a farmer looking at a holographic 3D farm model on a tablet in a lush Indian farm. Floating widgets display real-time satellite NDVI indices, soil moisture, and weather forecast curves. Cinematic lighting, ultra-modern UI, neon teal and amber accents, photorealistic. --ar 16:9*
@@ -59,7 +59,7 @@
 ---
 
 ## 📝 Introduction
-**KrishiSaarthi AI** is a production-grade, highly-polished multilingual agriculture intelligence platform built for small and marginal farmers in India. Integrating **Vite, React 19, Tailwind CSS v4, Lucide React, Framer Motion**, and a modular **TypeScript Express server** with a clean-architecture **Flutter** mobile application, it empowers farmers with microclimatic intelligence, remote sensing index analysis, image-based disease diagnostics, offline-resilient local sync queues, and explainable voice-driven agricultural advice in their native language (including regional dialects and Hinglish).
+**FarmSaarthi AI** is a production-grade, highly-polished multilingual agriculture intelligence platform built for small and marginal farmers in India. Integrating **Vite, React 19, Tailwind CSS v4, Lucide React, Framer Motion**, and a modular **TypeScript Express server** with a clean-architecture **Flutter** mobile application, it empowers farmers with microclimatic intelligence, remote sensing index analysis, image-based disease diagnostics, offline-resilient local sync queues, and explainable voice-driven agricultural advice in their native language (including regional dialects and Hinglish).
 
 ---
 
@@ -74,7 +74,7 @@ Smallholder and marginal farmers in developing agricultural economies face sever
 ---
 
 ## 💡 Solution Overview
-**KrishiSaarthi AI** bridges this divide by delivering a highly responsive, offline-capable digital framework:
+**FarmSaarthi AI** bridges this divide by delivering a highly responsive, offline-capable digital framework:
 1. **Explainable AI (XAI):** Not only recommends crops and identifies diseases, but explains *why* the decision was made, bridging trust.
 2. **Autonomous AI Agents & Memory Hub:** Caches farmer preferences, soil profiles, and advisory history to carry forward context.
 3. **Voice-First Interaction:** Real-time Speech-to-Text (STT) and Text-to-Speech (TTS) pipeline supporting 8 regional languages plus Hinglish.
@@ -249,7 +249,7 @@ graph TD
 ## 📂 Folder Structure
 
 ```text
-krishisaarthi-ai/
+farmsaarthi-ai/
 ├── .env.example                 # Template for required environment keys
 ├── .gitignore                   # Exclusions list
 ├── crop_recommendations.json    # Local agricultural seed dataset
@@ -357,7 +357,7 @@ The platform implements an **Autonomous AI Agent** via the `aiAgentServiceInstan
 The prompt templates inside `prompt_builder.ts` inject multi-source context variables to bound responses to authentic parameters:
 ```text
 [SYSTEM INTERACTION SCHEMA]
-You are KrishiSaarthi AI, the primary agricultural coordinator. Analyze the user parameters:
+You are FarmSaarthi AI, the primary agricultural coordinator. Analyze the user parameters:
 - Farm Soil Type: {soilType}
 - Active Cultivation: {cropName}
 - Telemetry - Moisture: {moisture}%, Temperature: {temp}°C, Humidity: {humidity}%
@@ -400,7 +400,7 @@ To establish trust among skeptical farmers, the backend implements symptom mappi
 ### 1. Home Dashboard
 ![Home Dashboard Screenshot](docs/screenshots/home.png)
 > **AI Generation Prompt (DALL-E 3 / Midjourney):**
-> *Clean dashboard UI of KrishiSaarthi AI mobile app. Displaying a green-themed farmer summary cards, high-contrast text, clear icons for weather forecast, soil profile status, and a large circular button 'Scan Crop Disease'. Material design system style.*
+> *Clean dashboard UI of FarmSaarthi AI mobile app. Displaying a green-themed farmer summary cards, high-contrast text, clear icons for weather forecast, soil profile status, and a large circular button 'Scan Crop Disease'. Material design system style.*
 
 ### 2. Leaf Scanner & Disease Detection
 ![Disease Detection Screenshot](docs/screenshots/disease-detection.png)
@@ -450,7 +450,7 @@ To establish trust among skeptical farmers, the backend implements symptom mappi
 ### 11. Login Screen
 ![Login Screenshot](docs/screenshots/login.png)
 > **AI Generation Prompt (DALL-E 3 / Midjourney):**
-> *A clean and modern login page for KrishiSaarthi AI app. Featuring phone number OTP field, organic green buttons, Google single sign-on selector, and Hindi/English language toggle. Transparent glassmorphic design against a field of wheat.*
+> *A clean and modern login page for FarmSaarthi AI app. Featuring phone number OTP field, organic green buttons, Google single sign-on selector, and Hindi/English language toggle. Transparent glassmorphic design against a field of wheat.*
 
 ### 12. Main Farm Dashboard
 ![Dashboard Screenshot](docs/screenshots/dashboard.png)
@@ -582,8 +582,8 @@ service cloud.firestore {
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/your-username/krishisaarthi-ai.git
-cd krishisaarthi-ai
+git clone https://github.com/your-username/FarmSaarthi-ai.git
+cd FarmSaarthi-ai
 ```
 
 ### 2. Configure Backend Server
@@ -743,9 +743,14 @@ npm run lint
 
 ---
 
-## 📽️ Demo Video
-[![KrishiSaarthi AI Video Demo](https://img.shields.io/badge/Demo_Video-Watch_on_YouTube-red?style=for-the-badge&logo=youtube)](https://youtube.com)
-> **Demo Video Placeholder:** Link will be updated with the live YouTube walkthrough showing crop disease scanning, voice agent chat, and the Officer Dashboard.
+## 📽️ Demo Video & Live Application
+
+🚀 **Live Deployed Application:** [farmsaarthi-ai-229084139257.asia-southeast1.run.app](https://farmsaarthi-ai-229084139257.asia-southeast1.run.app)
+
+[![FarmSaarthi AI Live System](https://img.shields.io/badge/Live_App-Access_on_Cloud_Run-blue?style=for-the-badge&logo=googlecloud)](https://farmsaarthi-ai-229084139257.asia-southeast1.run.app)
+[![FarmSaarthi AI Video Demo](https://img.shields.io/badge/Demo_Video-Watch_on_YouTube-red?style=for-the-badge&logo=youtube)](https://youtube.com)
+
+> **Demo Note:** The backend is deployed on Google Cloud Run in the `asia-southeast1` region, integrated with the live Gemini API and Firestore database. The YouTube link is a video walkthrough showing crop disease scanning, voice agent chat, and the Officer Dashboard.
 
 ---
 
