@@ -1,0 +1,188 @@
+{
+  "entities": {
+    "FarmProfile": {
+      "title": "FarmProfile",
+      "description": "Active digital profile representing a single farm plot with its metadata and latest telemetry",
+      "type": "object",
+      "properties": {
+        "farmId": { "type": "string", "description": "Unique identifier of the farm" },
+        "ownerId": { "type": "string", "description": "UID of the owning farmer" },
+        "latitude": { "type": "number", "description": "Central latitude coordinate" },
+        "longitude": { "type": "number", "description": "Central longitude coordinate" },
+        "polygonBoundary": { "type": "array", "description": "Coordinates enclosing the farm boundaries" },
+        "area": { "type": "number", "description": "Calculated size in acres" },
+        "village": { "type": "string", "description": "Location village name" },
+        "district": { "type": "string", "description": "Location district name" },
+        "state": { "type": "string", "description": "Location state name" },
+        "elevation": { "type": "number", "description": "Elevation in meters" },
+        "slope": { "type": "number", "description": "Average slope degree of land" },
+        "soilType": { "type": "string", "description": "Categorized soil profile description" },
+        "waterSource": { "type": "string", "description": "Primary irrigation water source" },
+        "crop": { "type": "string", "description": "Name of active crop being cultivated" },
+        "currentSeason": { "type": "string", "description": "Active agricultural season e.g. Kharif, Rabi" },
+        "groundWaterDepth": { "type": "string", "description": "Observed water table depth band" },
+        "lastRain": { "type": "string", "description": "Date or description of the last rain event" },
+        "ndvi": { "type": "number", "description": "Latest Normalized Difference Vegetation Index" },
+        "moisture": { "type": "number", "description": "Soil moisture percentage (0-100)" },
+        "temperature": { "type": "number", "description": "Ambient temperature in Celsius" },
+        "humidity": { "type": "number", "description": "Ambient humidity percentage" },
+        "wind": { "type": "number", "description": "Wind speed in km/h" },
+        "cloudCover": { "type": "number", "description": "Cloud cover percentage" },
+        "healthScore": { "type": "number", "description": "Aggregated health index (0-100)" },
+        "riskScore": { "type": "number", "description": "Aggregated threat index (0-100)" },
+        "updatedTime": { "type": "string", "description": "ISO timestamp of last parameter synchronization" }
+      },
+      "required": ["farmId", "ownerId", "latitude", "longitude", "area", "crop"]
+    },
+    "FarmAnalysis": {
+      "title": "FarmAnalysis",
+      "description": "Comprehensive index linking and caching raw data overlays for a farm plot",
+      "type": "object",
+      "properties": {
+        "farmId": { "type": "string" },
+        "lastUpdated": { "type": "string" },
+        "soilScore": { "type": "number" },
+        "waterScore": { "type": "number" },
+        "satelliteScore": { "type": "number" },
+        "weatherScore": { "type": "number" }
+      },
+      "required": ["farmId", "lastUpdated"]
+    },
+    "FarmHealth": {
+      "title": "FarmHealth",
+      "description": "Detailed multi-variable agronomic health matrix with direct advice histories",
+      "type": "object",
+      "properties": {
+        "farmId": { "type": "string" },
+        "healthScore": { "type": "number" },
+        "trend": { "type": "array" },
+        "recommendations": { "type": "array" },
+        "lastCheck": { "type": "string" }
+      },
+      "required": ["farmId", "healthScore"]
+    },
+    "SatelliteCache": {
+      "title": "SatelliteCache",
+      "description": "Earth observation values, NDVI, NDWI and land temperatures",
+      "type": "object",
+      "properties": {
+        "farmId": { "type": "string" },
+        "ndvi": { "type": "number" },
+        "ndwi": { "type": "number" },
+        "vegetationIndex": { "type": "number" },
+        "lst": { "type": "number" },
+        "greenCover": { "type": "number" },
+        "updatedTime": { "type": "string" }
+      },
+      "required": ["farmId", "ndvi", "ndwi", "lst"]
+    },
+    "WeatherCache": {
+      "title": "WeatherCache",
+      "description": "Microclimate parameters and standard forecast arrays",
+      "type": "object",
+      "properties": {
+        "farmId": { "type": "string" },
+        "temp": { "type": "number" },
+        "humidity": { "type": "number" },
+        "wind": { "type": "number" },
+        "pressure": { "type": "number" },
+        "uvIndex": { "type": "number" },
+        "heatIndex": { "type": "number" },
+        "hourlyForecast": { "type": "array" },
+        "dailyForecast": { "type": "array" },
+        "updatedTime": { "type": "string" }
+      },
+      "required": ["farmId", "temp", "humidity", "updatedTime"]
+    },
+    "RiskAnalysis": {
+      "title": "RiskAnalysis",
+      "description": "Comprehensive environmental and meteorological risk ratings (0-100)",
+      "type": "object",
+      "properties": {
+        "farmId": { "type": "string" },
+        "heatRisk": { "type": "number" },
+        "floodRisk": { "type": "number" },
+        "droughtRisk": { "type": "number" },
+        "pestRisk": { "type": "number" },
+        "diseaseRisk": { "type": "number" },
+        "waterRisk": { "type": "number" },
+        "stormRisk": { "type": "number" },
+        "warnings": { "type": "array" },
+        "updatedTime": { "type": "string" }
+      },
+      "required": ["farmId", "heatRisk", "floodRisk", "droughtRisk"]
+    },
+    "SoilAnalysis": {
+      "title": "SoilAnalysis",
+      "description": "Physicochemical and nutritional properties of the plot's topsoil",
+      "type": "object",
+      "properties": {
+        "farmId": { "type": "string" },
+        "soilType": { "type": "string" },
+        "organicCarbon": { "type": "number" },
+        "nitrogen": { "type": "number" },
+        "phosphorus": { "type": "number" },
+        "potassium": { "type": "number" },
+        "pH": { "type": "number" },
+        "salinity": { "type": "number" },
+        "texture": { "type": "string" },
+        "waterHoldingCapacity": { "type": "number" },
+        "drainage": { "type": "string" },
+        "updatedTime": { "type": "string" }
+      },
+      "required": ["farmId", "soilType", "nitrogen", "phosphorus", "potassium", "pH"]
+    },
+    "WaterAnalysis": {
+      "title": "WaterAnalysis",
+      "description": "Water source volumes, stress indicators and localized moisture budgets",
+      "type": "object",
+      "properties": {
+        "farmId": { "type": "string" },
+        "sourceType": { "type": "string" },
+        "groundwater": { "type": "number" },
+        "canal": { "type": "number" },
+        "river": { "type": "number" },
+        "lake": { "type": "number" },
+        "borewell": { "type": "number" },
+        "waterStress": { "type": "string" },
+        "waterAvailability": { "type": "number" },
+        "updatedTime": { "type": "string" }
+      },
+      "required": ["farmId", "waterStress", "waterAvailability"]
+    }
+  },
+  "firestore": {
+    "/farm_profiles/{farmId}": {
+      "schema": "FarmProfile",
+      "description": "Detailed agronomic metadata for user farm plots"
+    },
+    "/farm_analysis/{farmId}": {
+      "schema": "FarmAnalysis",
+      "description": "Linked score cache aggregating analysis states"
+    },
+    "/farm_health/{farmId}": {
+      "schema": "FarmHealth",
+      "description": "Detailed agronomic health tracking over time"
+    },
+    "/satellite_cache/{farmId}": {
+      "schema": "SatelliteCache",
+      "description": "Cached Earth Engine remote sensing outputs"
+    },
+    "/weather_cache/{farmId}": {
+      "schema": "WeatherCache",
+      "description": "Weather data caches mapped per farm coordinates"
+    },
+    "/risk_analysis/{farmId}": {
+      "schema": "RiskAnalysis",
+      "description": "Multi-peril index values evaluating vulnerability margins"
+    },
+    "/soil_analysis/{farmId}": {
+      "schema": "SoilAnalysis",
+      "description": "Soil chemical compositions and nutrient parameters"
+    },
+    "/water_analysis/{farmId}": {
+      "schema": "WaterAnalysis",
+      "description": "Water availability indexes and irrigation budget metrics"
+    }
+  }
+}

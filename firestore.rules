@@ -1,0 +1,157 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // 1. Global Zero-Trust Safety Net Default Deny
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // --- Core High-Integrity Helper Primitives ---
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isEmailVerified() {
+      return request.auth.token.email_verified == true;
+    }
+
+    function getUserData() {
+      return get(/databases/$(database)/documents/users/$(request.auth.uid)).data;
+    }
+
+    function getUserRole() {
+      return getUserData().role;
+    }
+
+    function isRole(role) {
+      return isSignedIn() && isEmailVerified() && getUserRole() == role;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    // Role-Specific Gates
+    function isFarmer() { return isRole('farmer'); }
+    function isOfficer() { return isRole('officer'); }
+    function isExpert() { return isRole('expert'); }
+    function isDistrictAdmin() { return isRole('district_admin'); }
+    function isSuperAdmin() { return isRole('super_admin'); }
+
+    // Master Relational Sync Lock (Derived Access through Farm Ownership)
+    function ownsFarm(farmId) {
+      return isSignedIn() && get(/databases/$(database)/documents/farm_profiles/$(farmId)).data.ownerId == request.auth.uid;
+    }
+
+    // --- Collection Rule Blocks ---
+
+    // 2. User Accounts & PII Isolation Block
+    match /users/{userId} {
+      allow get: if isSignedIn();
+      allow list: if isSuperAdmin() || isDistrictAdmin() || isOfficer();
+      allow create: if isSignedIn() && request.auth.uid == userId && (
+        // Prevent privilege escalation and self-assignment during sign-up
+        request.resource.data.role == 'farmer' &&
+        request.resource.data.status == 'active' &&
+        request.resource.data.uid == userId
+      );
+      allow update: if isSignedIn() && (
+        // Users can edit their own profiles except critical roles/status fields
+        (request.auth.uid == userId && !request.resource.data.diff(resource.data).affectedKeys().hasAny(['role', 'status', 'uid'])) ||
+        // Staff can update anything (approving, upgrading roles)
+        isSuperAdmin() || isDistrictAdmin() || isOfficer()
+      );
+      allow delete: if isSuperAdmin();
+    }
+
+    // 3. Farm Profiles Collection
+    match /farm_profiles/{farmId} {
+      allow get: if isSignedIn() && (
+        resource.data.ownerId == request.auth.uid ||
+        isOfficer() || isExpert() || isDistrictAdmin() || isSuperAdmin()
+      );
+      allow list: if isSignedIn() && (
+        resource.data.ownerId == request.auth.uid ||
+        isOfficer() || isExpert() || isDistrictAdmin() || isSuperAdmin()
+      );
+      allow create: if isSignedIn() && isEmailVerified() && (
+        request.resource.data.ownerId == request.auth.uid &&
+        request.resource.data.farmId == farmId &&
+        request.resource.data.area is number &&
+        request.resource.data.crop is string
+      );
+      allow update: if isSignedIn() && (
+        (resource.data.ownerId == request.auth.uid && !request.resource.data.diff(resource.data).affectedKeys().hasAny(['ownerId', 'farmId'])) ||
+        isSuperAdmin() || isDistrictAdmin()
+      );
+      allow delete: if isSignedIn() && (
+        resource.data.ownerId == request.auth.uid ||
+        isSuperAdmin()
+      );
+    }
+
+    // 4. Telemetry and Analysis Sub-Caches (Relational Lock Pattern)
+    match /farm_analysis/{farmId} {
+      allow read: if ownsFarm(farmId) || isOfficer() || isExpert() || isDistrictAdmin() || isSuperAdmin();
+      allow write: if ownsFarm(farmId) || isOfficer() || isExpert() || isDistrictAdmin() || isSuperAdmin();
+    }
+    match /farm_health/{farmId} {
+      allow read: if ownsFarm(farmId) || isOfficer() || isExpert() || isDistrictAdmin() || isSuperAdmin();
+      allow write: if ownsFarm(farmId) || isOfficer() || isExpert() || isDistrictAdmin() || isSuperAdmin();
+    }
+    match /satellite_cache/{farmId} {
+      allow read: if ownsFarm(farmId) || isOfficer() || isExpert() || isDistrictAdmin() || isSuperAdmin();
+      allow write: if ownsFarm(farmId) || isOfficer() || isExpert() || isDistrictAdmin() || isSuperAdmin();
+    }
+    match /weather_cache/{farmId} {
+      allow read: if ownsFarm(farmId) || isOfficer() || isExpert() || isDistrictAdmin() || isSuperAdmin();
+      allow write: if ownsFarm(farmId) || isOfficer() || isExpert() || isDistrictAdmin() || isSuperAdmin();
+    }
+    match /risk_analysis/{farmId} {
+      allow read: if ownsFarm(farmId) || isOfficer() || isExpert() || isDistrictAdmin() || isSuperAdmin();
+      allow write: if ownsFarm(farmId) || isOfficer() || isExpert() || isDistrictAdmin() || isSuperAdmin();
+    }
+    match /soil_analysis/{farmId} {
+      allow read: if ownsFarm(farmId) || isOfficer() || isExpert() || isDistrictAdmin() || isSuperAdmin();
+      allow write: if ownsFarm(farmId) || isOfficer() || isExpert() || isDistrictAdmin() || isSuperAdmin();
+    }
+    match /water_analysis/{farmId} {
+      allow read: if ownsFarm(farmId) || isOfficer() || isExpert() || isDistrictAdmin() || isSuperAdmin();
+      allow write: if ownsFarm(farmId) || isOfficer() || isExpert() || isDistrictAdmin() || isSuperAdmin();
+    }
+
+    // 5. Crop Diseases Diagnoses Collection
+    match /crop_diagnoses/{diagnosisId} {
+      allow get, list: if isSignedIn() && (
+        resource.data.farmerId == request.auth.uid ||
+        isOfficer() || isExpert() || isDistrictAdmin() || isSuperAdmin()
+      );
+      allow create: if isSignedIn() && isEmailVerified() && (
+        request.resource.data.farmerId == request.auth.uid
+      );
+      allow update: if isSignedIn() && (
+        isSuperAdmin() || isDistrictAdmin()
+      );
+      allow delete: if isSuperAdmin();
+    }
+
+    // 6. Expert Diagnostic Cases
+    match /expert_cases/{caseId} {
+      allow get, list: if isSignedIn() && (
+        resource.data.farmerId == request.auth.uid ||
+        isOfficer() || isExpert() || isDistrictAdmin() || isSuperAdmin()
+      );
+      allow create: if isSignedIn() && isEmailVerified() && (
+        request.resource.data.farmerId == request.auth.uid &&
+        request.resource.data.status == 'Pending'
+      );
+      allow update: if isSignedIn() && (
+        // Farmers can modify symptoms but not expert replies/statuses
+        (resource.data.farmerId == request.auth.uid && !request.resource.data.diff(resource.data).affectedKeys().hasAny(['farmerId', 'status', 'assignedTo', 'prescription', 'expertId'])) ||
+        isExpert() || isOfficer() || isSuperAdmin()
+      );
+      allow delete: if isSuperAdmin();
+    }
+  }
+}

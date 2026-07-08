@@ -1,0 +1,488 @@
+[
+  {
+    "id": "rec_1783446445898",
+    "farmId": "test1",
+    "timestamp": "2026-07-07T17:47:25.898Z",
+    "inputCriteria": {
+      "soilType": "Clay",
+      "pH": 6.5,
+      "waterSource": "Borewell",
+      "season": "Kharif",
+      "prevCrops": [
+        "Wheat"
+      ]
+    },
+    "recommendation": {
+      "topRecommendations": [
+        {
+          "cropName": "Cotton",
+          "score": 96,
+          "profitEstimate": "₹85,500 - ₹1,09,250 / Acre",
+          "waterRequirement": "500-700 mm",
+          "riskLevel": "LOW",
+          "reason": "This crop is suitable because the soil pH of 6.5 matches the ideal range, water requirements match your Borewell irrigation system, and projected profit estimates are extremely viable.",
+          "confidence": 96,
+          "advantages": [
+            "Optimal fit for soil type (Clay) and current pH level.",
+            "Ideal for fields with durable canal/borewell irrigation."
+          ],
+          "disadvantages": [
+            "Highly vulnerable to crop pests during humid forecast days."
+          ],
+          "scores": {
+            "waterScore": 25,
+            "soilScore": 20,
+            "weatherScore": 20,
+            "marketScore": 14,
+            "riskScore": 10,
+            "historyScore": 7,
+            "totalScore": 96
+          },
+          "insight": {
+            "whyThisCrop": "Cotton is a top choice because the current Kharif conditions support its cycle with optimal thermal indices.",
+            "whyNotOtherCrops": "Other high-water species might lead to irrigation constraints under current water table indicators.",
+            "contributions": {
+              "soil": 21,
+              "weather": 21,
+              "water": 26,
+              "satellite": 15,
+              "market": 15
+            }
+          }
+        },
+        {
+          "cropName": "Soybean",
+          "score": 91,
+          "profitEstimate": "₹61,200 - ₹78,200 / Acre",
+          "waterRequirement": "450-700 mm",
+          "riskLevel": "LOW",
+          "reason": "This crop is suitable because the soil pH of 6.5 matches the ideal range, water requirements match your Borewell irrigation system, and projected profit estimates are extremely viable.",
+          "confidence": 91,
+          "advantages": [
+            "Optimal fit for soil type (Clay) and current pH level.",
+            "Ideal for fields with durable canal/borewell irrigation."
+          ],
+          "disadvantages": [
+            "Requires structural fertilizer applications."
+          ],
+          "scores": {
+            "waterScore": 25,
+            "soilScore": 20,
+            "weatherScore": 20,
+            "marketScore": 9,
+            "riskScore": 10,
+            "historyScore": 7,
+            "totalScore": 91
+          },
+          "insight": {
+            "whyThisCrop": "Soybean is a top choice because the current Kharif conditions support its cycle with optimal thermal indices.",
+            "whyNotOtherCrops": "Other high-water species might lead to irrigation constraints under current water table indicators.",
+            "contributions": {
+              "soil": 22,
+              "weather": 22,
+              "water": 27,
+              "satellite": 15,
+              "market": 10
+            }
+          }
+        },
+        {
+          "cropName": "Sugarcane",
+          "score": 90,
+          "profitEstimate": "₹1,26,000 - ₹1,61,000 / Acre",
+          "waterRequirement": "1500-2500 mm",
+          "riskLevel": "LOW",
+          "reason": "This crop is suitable because the soil pH of 6.5 matches the ideal range, water requirements match your Borewell irrigation system, and projected profit estimates are extremely viable.",
+          "confidence": 90,
+          "advantages": [
+            "Optimal fit for soil type (Clay) and current pH level.",
+            "Ideal for fields with durable canal/borewell irrigation."
+          ],
+          "disadvantages": [
+            "Requires structural fertilizer applications."
+          ],
+          "scores": {
+            "waterScore": 18,
+            "soilScore": 20,
+            "weatherScore": 20,
+            "marketScore": 15,
+            "riskScore": 10,
+            "historyScore": 7,
+            "totalScore": 90
+          },
+          "insight": {
+            "whyThisCrop": "Sugarcane is a top choice because the current Kharif conditions support its cycle with optimal thermal indices.",
+            "whyNotOtherCrops": "Other high-water species might lead to irrigation constraints under current water table indicators.",
+            "contributions": {
+              "soil": 22,
+              "weather": 22,
+              "water": 20,
+              "satellite": 15,
+              "market": 17
+            }
+          }
+        }
+      ],
+      "bestCrop": "Cotton",
+      "summaryReason": "Based on your digital twin metrics, Cotton emerges as the single most viable fit for the active Kharif season, delivering superior resource economy and profit yields.",
+      "farmSuitabilityScore": 92,
+      "generatedAt": "2026-07-07T17:47:15.890Z"
+    }
+  },
+  {
+    "id": "rec_1783446366417",
+    "farmId": "test1",
+    "timestamp": "2026-07-07T17:46:06.417Z",
+    "inputCriteria": {
+      "soilType": "Clay",
+      "pH": 6.5,
+      "waterSource": "Borewell",
+      "season": "Kharif",
+      "prevCrops": [
+        "Wheat"
+      ]
+    },
+    "recommendation": {
+      "topRecommendations": [
+        {
+          "cropName": "Cotton",
+          "score": 96,
+          "profitEstimate": "₹85,500 - ₹1,09,250 / Acre",
+          "waterRequirement": "500-700 mm",
+          "riskLevel": "LOW",
+          "reason": "This crop is suitable because the soil pH of 6.5 matches the ideal range, water requirements match your Borewell irrigation system, and projected profit estimates are extremely viable.",
+          "confidence": 96,
+          "advantages": [
+            "Optimal fit for soil type (Clay) and current pH level.",
+            "Ideal for fields with durable canal/borewell irrigation."
+          ],
+          "disadvantages": [
+            "Highly vulnerable to crop pests during humid forecast days."
+          ],
+          "scores": {
+            "waterScore": 25,
+            "soilScore": 20,
+            "weatherScore": 20,
+            "marketScore": 14,
+            "riskScore": 10,
+            "historyScore": 7,
+            "totalScore": 96
+          },
+          "insight": {
+            "whyThisCrop": "Cotton is a top choice because the current Kharif conditions support its cycle with optimal thermal indices.",
+            "whyNotOtherCrops": "Other high-water species might lead to irrigation constraints under current water table indicators.",
+            "contributions": {
+              "soil": 21,
+              "weather": 21,
+              "water": 26,
+              "satellite": 15,
+              "market": 15
+            }
+          }
+        },
+        {
+          "cropName": "Soybean",
+          "score": 91,
+          "profitEstimate": "₹61,200 - ₹78,200 / Acre",
+          "waterRequirement": "450-700 mm",
+          "riskLevel": "LOW",
+          "reason": "This crop is suitable because the soil pH of 6.5 matches the ideal range, water requirements match your Borewell irrigation system, and projected profit estimates are extremely viable.",
+          "confidence": 91,
+          "advantages": [
+            "Optimal fit for soil type (Clay) and current pH level.",
+            "Ideal for fields with durable canal/borewell irrigation."
+          ],
+          "disadvantages": [
+            "Requires structural fertilizer applications."
+          ],
+          "scores": {
+            "waterScore": 25,
+            "soilScore": 20,
+            "weatherScore": 20,
+            "marketScore": 9,
+            "riskScore": 10,
+            "historyScore": 7,
+            "totalScore": 91
+          },
+          "insight": {
+            "whyThisCrop": "Soybean is a top choice because the current Kharif conditions support its cycle with optimal thermal indices.",
+            "whyNotOtherCrops": "Other high-water species might lead to irrigation constraints under current water table indicators.",
+            "contributions": {
+              "soil": 22,
+              "weather": 22,
+              "water": 27,
+              "satellite": 15,
+              "market": 10
+            }
+          }
+        },
+        {
+          "cropName": "Sugarcane",
+          "score": 90,
+          "profitEstimate": "₹1,26,000 - ₹1,61,000 / Acre",
+          "waterRequirement": "1500-2500 mm",
+          "riskLevel": "LOW",
+          "reason": "This crop is suitable because the soil pH of 6.5 matches the ideal range, water requirements match your Borewell irrigation system, and projected profit estimates are extremely viable.",
+          "confidence": 90,
+          "advantages": [
+            "Optimal fit for soil type (Clay) and current pH level.",
+            "Ideal for fields with durable canal/borewell irrigation."
+          ],
+          "disadvantages": [
+            "Requires structural fertilizer applications."
+          ],
+          "scores": {
+            "waterScore": 18,
+            "soilScore": 20,
+            "weatherScore": 20,
+            "marketScore": 15,
+            "riskScore": 10,
+            "historyScore": 7,
+            "totalScore": 90
+          },
+          "insight": {
+            "whyThisCrop": "Sugarcane is a top choice because the current Kharif conditions support its cycle with optimal thermal indices.",
+            "whyNotOtherCrops": "Other high-water species might lead to irrigation constraints under current water table indicators.",
+            "contributions": {
+              "soil": 22,
+              "weather": 22,
+              "water": 20,
+              "satellite": 15,
+              "market": 17
+            }
+          }
+        }
+      ],
+      "bestCrop": "Cotton",
+      "summaryReason": "Based on your digital twin metrics, Cotton emerges as the single most viable fit for the active Kharif season, delivering superior resource economy and profit yields.",
+      "farmSuitabilityScore": 92,
+      "generatedAt": "2026-07-07T17:45:56.413Z"
+    }
+  },
+  {
+    "id": "rec_1783445830208",
+    "farmId": "farm_7m9ib07qh",
+    "timestamp": "2026-07-07T17:37:10.208Z",
+    "inputCriteria": {
+      "soilType": "Clay Loam",
+      "pH": 6.2,
+      "waterSource": "Borewell",
+      "season": "Kharif",
+      "prevCrops": [
+        "Tomato"
+      ]
+    },
+    "recommendation": {
+      "topRecommendations": [
+        {
+          "cropName": "Cotton",
+          "score": 97,
+          "profitEstimate": "₹85,500 - ₹1,09,250 / Acre",
+          "waterRequirement": "500-700 mm",
+          "riskLevel": "LOW",
+          "reason": "This crop is suitable because the soil pH of 6.2 matches the ideal range, water requirements match your Borewell irrigation system, and projected profit estimates are extremely viable.",
+          "confidence": 97,
+          "advantages": [
+            "Optimal fit for soil type (Clay Loam) and current pH level.",
+            "Ideal for fields with durable canal/borewell irrigation."
+          ],
+          "disadvantages": [
+            "Highly vulnerable to crop pests during humid forecast days."
+          ],
+          "scores": {
+            "waterScore": 25,
+            "soilScore": 20,
+            "weatherScore": 20,
+            "marketScore": 14,
+            "riskScore": 10,
+            "historyScore": 8,
+            "totalScore": 97
+          },
+          "insight": {
+            "whyThisCrop": "Cotton is a top choice because the current Kharif conditions support its cycle with optimal thermal indices.",
+            "whyNotOtherCrops": "Other high-water species might lead to irrigation constraints under current water table indicators.",
+            "contributions": {
+              "soil": 21,
+              "weather": 21,
+              "water": 26,
+              "satellite": 15,
+              "market": 14
+            }
+          }
+        },
+        {
+          "cropName": "Wheat",
+          "score": 87,
+          "profitEstimate": "₹49,500 - ₹63,250 / Acre",
+          "waterRequirement": "450-650 mm",
+          "riskLevel": "LOW",
+          "reason": "This crop is suitable because the soil pH of 6.2 matches the ideal range, water requirements match your Borewell irrigation system, and projected profit estimates are extremely viable.",
+          "confidence": 87,
+          "advantages": [
+            "Optimal fit for soil type (Clay Loam) and current pH level.",
+            "Ideal for fields with durable canal/borewell irrigation."
+          ],
+          "disadvantages": [
+            "Requires structural fertilizer applications."
+          ],
+          "scores": {
+            "waterScore": 25,
+            "soilScore": 20,
+            "weatherScore": 15,
+            "marketScore": 9,
+            "riskScore": 10,
+            "historyScore": 8,
+            "totalScore": 87
+          },
+          "insight": {
+            "whyThisCrop": "Wheat is a top choice because the current Kharif conditions support its cycle with optimal thermal indices.",
+            "whyNotOtherCrops": "Other high-water species might lead to irrigation constraints under current water table indicators.",
+            "contributions": {
+              "soil": 23,
+              "weather": 17,
+              "water": 29,
+              "satellite": 15,
+              "market": 10
+            }
+          }
+        },
+        {
+          "cropName": "Maize (Corn)",
+          "score": 87,
+          "profitEstimate": "₹52,200 - ₹66,700 / Acre",
+          "waterRequirement": "500-800 mm",
+          "riskLevel": "LOW",
+          "reason": "This crop is suitable because the soil pH of 6.2 matches the ideal range, water requirements match your Borewell irrigation system, and projected profit estimates are extremely viable.",
+          "confidence": 87,
+          "advantages": [
+            "Optimal fit for soil type (Clay Loam) and current pH level.",
+            "Ideal for fields with durable canal/borewell irrigation."
+          ],
+          "disadvantages": [
+            "Requires structural fertilizer applications."
+          ],
+          "scores": {
+            "waterScore": 25,
+            "soilScore": 13,
+            "weatherScore": 20,
+            "marketScore": 11,
+            "riskScore": 10,
+            "historyScore": 8,
+            "totalScore": 87
+          },
+          "insight": {
+            "whyThisCrop": "Maize (Corn) is a top choice because the current Kharif conditions support its cycle with optimal thermal indices.",
+            "whyNotOtherCrops": "Other high-water species might lead to irrigation constraints under current water table indicators.",
+            "contributions": {
+              "soil": 15,
+              "weather": 23,
+              "water": 29,
+              "satellite": 15,
+              "market": 13
+            }
+          }
+        }
+      ],
+      "bestCrop": "Cotton",
+      "summaryReason": "Based on your digital twin metrics, Cotton emerges as the single most viable fit for the active Kharif season, delivering superior resource economy and profit yields.",
+      "farmSuitabilityScore": 90,
+      "generatedAt": "2026-07-07T17:37:06.390Z"
+    }
+  },
+  {
+    "id": "rec_pre_1",
+    "farmId": "farm_active_twin",
+    "timestamp": "2026-07-05T17:37:02.310Z",
+    "inputCriteria": {
+      "soilType": "Black Clayey Soil",
+      "pH": 6.8,
+      "waterSource": "Borewell Irrigation",
+      "season": "Kharif",
+      "prevCrops": [
+        "Wheat"
+      ]
+    },
+    "recommendation": {
+      "bestCrop": "Cotton",
+      "summaryReason": "Cotton is the most compatible crop based on the deep clayey soil, high water holding capacity, and favorable vegetative indexes.",
+      "farmSuitabilityScore": 89,
+      "generatedAt": "2026-07-05T17:37:02.310Z",
+      "topRecommendations": [
+        {
+          "cropName": "Cotton",
+          "score": 89,
+          "profitEstimate": "₹85,000 - ₹1,15,000 / Acre",
+          "waterRequirement": "500-700 mm",
+          "riskLevel": "LOW",
+          "reason": "Excellent fit for Black Clayey Soil. Cotton exhibits high drought resistance under current summer wind trends and high market profitability indicators.",
+          "confidence": 89,
+          "advantages": [
+            "Black soil has ideal water retention properties suitable for high fiber yields.",
+            "Prevents soil nitrogen depletion when rotated after cereal crops like Wheat.",
+            "Current cotton market prices are trending upwards by 12%."
+          ],
+          "disadvantages": [
+            "Vulnerable to pink bollworm infestations if relative humidity spikes above 80%."
+          ],
+          "scores": {
+            "waterScore": 22,
+            "soilScore": 19,
+            "weatherScore": 18,
+            "marketScore": 14,
+            "riskScore": 8,
+            "historyScore": 8,
+            "totalScore": 89
+          },
+          "insight": {
+            "whyThisCrop": "Cotton matches the physical properties of clay soils perfectly, extracting deep moisture and thriving under 25-35°C ranges.",
+            "whyNotOtherCrops": "Water-intensive crops such as Sugarcane should be avoided due to the moderate availability index of your borewell table.",
+            "contributions": {
+              "soil": 21,
+              "weather": 20,
+              "water": 25,
+              "satellite": 15,
+              "market": 19
+            }
+          }
+        },
+        {
+          "cropName": "Soybean",
+          "score": 78,
+          "profitEstimate": "₹60,000 - ₹85,000 / Acre",
+          "waterRequirement": "450-700 mm",
+          "riskLevel": "LOW",
+          "reason": "A short-duration legume crop that enriches nitrogen in soil. Highly compatible with loamy-clay soil textures.",
+          "confidence": 78,
+          "advantages": [
+            "Improves biological nitrogen fixation, reducing future urea fertilizer costs.",
+            "Low crop cycle duration (90-110 days) allows double-cropping in Rabi.",
+            "Stable, reliable government minimum support price (MSP)."
+          ],
+          "disadvantages": [
+            "Requires balanced phosphorus applications for root nodulation."
+          ],
+          "scores": {
+            "waterScore": 19,
+            "soilScore": 16,
+            "weatherScore": 17,
+            "marketScore": 11,
+            "riskScore": 8,
+            "historyScore": 7,
+            "totalScore": 78
+          },
+          "insight": {
+            "whyThisCrop": "Soybean performs extremely well on loamy-clays and matches mild temperatures predicted over the next fortnight.",
+            "whyNotOtherCrops": "Cereal crops like Maize yield less profit than legume options under these rotation schedules.",
+            "contributions": {
+              "soil": 21,
+              "weather": 22,
+              "water": 24,
+              "satellite": 15,
+              "market": 18
+            }
+          }
+        }
+      ]
+    }
+  }
+]

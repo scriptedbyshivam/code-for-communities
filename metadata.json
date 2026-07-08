@@ -1,0 +1,6 @@
+{
+  "name": "FarmSaarthi AI",
+  "description": "A premium AI-powered multilingual agriculture platform for Indian farmers, featuring real-time weather insights, agronomic recommendations, and disease diagnostics.",
+  "requestFramePermissions": ["microphone", "camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

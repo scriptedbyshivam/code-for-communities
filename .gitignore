@@ -1,0 +1,14 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Local runtime JSON databases
+*_store.json
+crop_diagnoses.json
+crop_reminders.json
+decisions.json
