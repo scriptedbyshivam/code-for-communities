@@ -53,9 +53,6 @@
 
 ![FarmSaarthi AI Banner](docs/banner.png)
 
-> **AI Image Generation Prompt (Midjourney / DALL-E 3):**
-> *A high-tech digital agriculture wide banner showing a farmer looking at a holographic 3D farm model on a tablet in a lush Indian farm. Floating widgets display real-time satellite NDVI indices, soil moisture, and weather forecast curves. Cinematic lighting, ultra-modern UI, neon teal and amber accents, photorealistic. --ar 16:9*
-
 ---
 
 ## 📝 Introduction
@@ -395,77 +392,67 @@ To establish trust among skeptical farmers, the backend implements symptom mappi
 
 ---
 
-## 🖼️ Visual Showcase & Screen Prompts
+## 🖼️ Visual Showcase
 
-### 1. Home Dashboard
-![Home Dashboard Screenshot](docs/screenshots/home.png)
-> **AI Generation Prompt (DALL-E 3 / Midjourney):**
-> *Clean dashboard UI of FarmSaarthi AI mobile app. Displaying a green-themed farmer summary cards, high-contrast text, clear icons for weather forecast, soil profile status, and a large circular button 'Scan Crop Disease'. Material design system style.*
+### 1. Splash Screen
+![Splash Screen](docs/screenshots/Screenshot%202026-07-08%20214442.png)
+*Initial branding entrance animation with fluid fade-in logo transitions.*
 
-### 2. Leaf Scanner & Disease Detection
-![Disease Detection Screenshot](docs/screenshots/disease-detection.png)
-> **AI Generation Prompt (DALL-E 3 / Midjourney):**
-> *A UI showing the Crop Disease Scanning interface. A viewport showing a tomato leaf with highlighted bounding boxes identifying yellow leaf spots. Below it, diagnostic advice reads "Early Blight detected - 94% confidence" with chemical and organic recommendations.*
+### 2. Onboarding Screen
+![Onboarding Screen](docs/screenshots/Screenshot%202026-07-08%20214510.png)
+*A welcoming slider screen highlighting core features like disease scanning and weather advisory.*
 
-### 3. Digital Farm Twin (Earth Engine Map)
-![Earth Engine Screenshot](docs/screenshots/earth-engine.png)
-> **AI Generation Prompt (DALL-E 3 / Midjourney):**
-> *A high-tech agricultural satellite mapping screen. Showing a highlighted polygon outlining a farm boundary. Color-coded NDVI health indicators (dark green for high vegetation, orange for dry soil) overlaying the farm topography.*
+### 3. Cryptographic Login Screen
+![Login Screen](docs/screenshots/Screenshot%202026-07-08%20214633.png)
+*Multi-mode authentication portal supporting OTP SMS logs and secure login.*
 
-### 4. Interactive Voice Assistant
-![Voice Assistant Screenshot](docs/screenshots/voice-assistant.png)
-> **AI Generation Prompt (DALL-E 3 / Midjourney):**
-> *A simple mobile app screen with a large central glowing microphone icon representing an AI voice agent. Text waves pulse outwards in a green gradient. Transcribed text at the top reads: "How can I increase cotton yield this season?"*
+### 4. Complete Profile Setup Wizard
+![Complete Profile Setup](docs/screenshots/Screenshot%202026-07-08%20214813.png)
+*5-Step profile wizard configuring regional language preferences, geographic locations, and soil properties.*
 
-### 5. Crop Recommendation Suite
-![Crop Recommendation Screenshot](docs/screenshots/crop-recommendation.png)
-> **AI Generation Prompt (DALL-E 3 / Midjourney):**
-> *Clean UI showing crop recommendation results. Top bar indicates 'Highly Recommended: Chickpeas (92% match)'. A breakdown card displays soil requirements, projected profit per acre, and a visual graph showing nitrogen and phosphorus alignment values.*
+### 5. Farmer Home Dashboard
+![Farmer Home Dashboard](docs/screenshots/Screenshot%202026-07-08%20215008.png)
+*Central user dashboard showing weather advisor widgets, active crop listings, and quick action routes.*
 
-### 6. Weather Advisor Page
-![Weather Dashboard Screenshot](docs/screenshots/weather-dashboard.png)
-> **AI Generation Prompt (DALL-E 3 / Midjourney):**
-> *Weather dashboard for farmers. Shows a rain cloud animation, a 7-day weather timeline, and a critical alert card saying 'High chance of sudden rain in 48 hours - Advisory: Postpone pesticide spraying until Tuesday'.*
+### 6. Digital Farm Twin Coordinator
+![Digital Farm Twin](docs/screenshots/Screenshot%202026-07-08%20215121.png)
+*Renders active land parcel boundary polygons and localized soil telemetry on interactive maps.*
 
-### 7. Village Network & Officer Dashboard
-![Officer Dashboard Screenshot](docs/screenshots/officer-dashboard.png)
-> **AI Generation Prompt (DALL-E 3 / Midjourney):**
-> *Enterprise dashboard for agricultural field officers. Map display with warning flags over clustered village boundaries. A list view of 'Pending Field Verifications' showing names of farmers, crop issues, and severity indicators.*
+### 7. Weather Advisory Suite
+![Weather Advisory Suite](docs/screenshots/Screenshot%202026-07-08%20215201.png)
+*Microclimatic weather insights showing rain timelines and preventative agricultural warnings.*
 
-### 8. Expert Diagnostics Portal
-![Expert Dashboard Screenshot](docs/screenshots/expert-dashboard.png)
-> **AI Generation Prompt (DALL-E 3 / Midjourney):**
-> *Expert advisory console. Large image pane showing zoomed-in leaf disease symptoms. Sidebar with text edit box 'Enter Prescribed Treatment' and dropdown selectors for pesticide category, application rates, and resolution buttons.*
+### 8. Earth Engine Satellite Mapping
+![Earth Engine Mapping](docs/screenshots/Screenshot%202026-07-08%20215310.png)
+*Visualizes evolutions of soil vegetation indexes (NDVI, NDWI) retrieved via Earth Engine overlays.*
 
-### 9. Admin Operations Console
-![Admin Dashboard Screenshot](docs/screenshots/admin-dashboard.png)
-> **AI Generation Prompt (DALL-E 3 / Midjourney):**
-> *Web application admin dashboard. Key indicators show 'Active Users: 12,450', 'System Health: 100%', 'API Latency: 120ms'. Line graphs show weekly query counts and bar charts represent resolution rates of district cases.*
+### 9. Crop Recommendation Dashboard
+![Crop Recommendation Dashboard](docs/screenshots/Screenshot%202026-07-08%20215354.png)
+*Displays matched crop priorities and profit margin estimates derived from AI inference.*
 
-### 10. Analytical Insights
-![Analytics Screenshot](docs/screenshots/analytics.png)
-> **AI Generation Prompt (DALL-E 3 / Midjourney):**
-> *Agricultural analytics screen. Showing charts displaying crop production trends, groundwater depletion curves over five years, and scatter diagrams correlating humidity variables with regional blight outbreaks.*
+### 10. Crop Health Suite & Leaf Scanner
+![Crop Health Suite](docs/screenshots/Screenshot%202026-07-08%20215433.png)
+*Computer-vision leaf diagnostic scanning identifying crop blight diseases and chemical remedies.*
 
-### 11. Login Screen
-![Login Screenshot](docs/screenshots/login.png)
-> **AI Generation Prompt (DALL-E 3 / Midjourney):**
-> *A clean and modern login page for FarmSaarthi AI app. Featuring phone number OTP field, organic green buttons, Google single sign-on selector, and Hindi/English language toggle. Transparent glassmorphic design against a field of wheat.*
+### 11. Decision Suite & Voice AI
+![Decision Suite](docs/screenshots/Screenshot%202026-07-08%20215703.png)
+*Interactive voice assistant chat allowing farmers to query agronomists in Hindi/Hinglish.*
 
-### 12. Main Farm Dashboard
-![Dashboard Screenshot](docs/screenshots/dashboard.png)
-> **AI Generation Prompt (DALL-E 3 / Midjourney):**
-> *General user dashboard for the farmer app. Displaying quick action widgets for disease scan, weather alert tickers, current crop profiles, market rate indicators, and a floating AI helper widget. Vibrant color palette, modern UI card grids.*
+### 12. Market Intelligence & Mandi Rates
+![Market Intelligence](docs/screenshots/Screenshot%202026-07-08%20215746.png)
+*Real-time mandi crop pricing monitors, MSP tables, and eligibility matches for government schemes.*
 
-### 13. Interactive AI Chat
-![AI Chat Screenshot](docs/screenshots/ai-chat.png)
-> **AI Generation Prompt (DALL-E 3 / Midjourney):**
-> *Modern instant messaging interface showing a conversation between a farmer and an AI Agronomist. Circular avatar cards, speech bubbles with agricultural advice, quick-reply buttons like 'Recommend fertilizer' and 'Check weather impact'.*
+### 13. Offline Synchronization Hub
+![Offline Sync Hub](docs/screenshots/Screenshot%202026-07-08%20215806.png)
+*Local storage buffers displaying reactive syncing states for zero-connectivity zones.*
 
-### 14. Spatial Maps Layout
-![Maps Screenshot](docs/screenshots/maps.png)
-> **AI Generation Prompt (DALL-E 3 / Midjourney):**
-> *An interactive topographic map view. Highlighting neighboring farms, local water resources, crop distribution circles in different colors (green for rice, yellow for wheat), and district authority office locations marked with pins.*
+### 14. Village Analytics & Officer Dashboard
+![Officer Dashboard](docs/screenshots/Screenshot%202026-07-08%20215837.png)
+*Regional disease case metrics, field officer tracking, and local village threat dashboards.*
+
+### 15. System Metrics & Admin Console
+![Admin Console](docs/screenshots/Screenshot%202026-07-08%20215907.png)
+*Operations analytics displaying user registrations, system API latencies, and service logs.*
 
 ---
 
